@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1797232089051,
+  "projectRoot": "C:\\workspace_personal\\baekjoon_py",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": {
+      "defaultBranch": "master",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "261214": {
+      "path": "261214",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1797232088895,
+      "keyFiles": [
+        "31403.py"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
