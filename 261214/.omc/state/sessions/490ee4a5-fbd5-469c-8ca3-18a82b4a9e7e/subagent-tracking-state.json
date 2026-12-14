@@ -131,10 +131,54 @@
       "synthetic": true,
       "telemetry_status": "unmatched_stop",
       "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "a0285be67fe1436cd",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-14T08:19:14.873Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-14T08:19:14.873Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "a2194bd8394de9c5c",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-14T08:20:02.985Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-14T08:20:02.985Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "a1c7a380e358bb4bd",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-14T08:21:16.485Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-14T08:21:16.485Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "afe832bed11655903",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-14T08:21:48.678Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-14T08:21:48.678Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
     }
   ],
   "total_spawned": 0,
-  "total_completed": 12,
+  "total_completed": 16,
   "total_failed": 0,
-  "last_updated": "2026-12-14T08:13:57.244Z"
+  "last_updated": "2026-12-14T08:21:48.706Z"
 }
