@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1797232089051,
+  "lastScanned": 1797500959457,
   "projectRoot": "C:\\workspace_personal\\baekjoon_py",
   "techStack": {
     "languages": [
@@ -44,10 +44,29 @@
     "261214": {
       "path": "261214",
       "purpose": null,
-      "fileCount": 1,
-      "lastAccessed": 1797232088895,
+      "fileCount": 2,
+      "lastAccessed": 1797500959140,
       "keyFiles": [
+        "28702.py",
         "31403.py"
+      ]
+    },
+    "261215": {
+      "path": "261215",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1797500959141,
+      "keyFiles": [
+        "4949.py"
+      ]
+    },
+    "261217": {
+      "path": "261217",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1797500959141,
+      "keyFiles": [
+        "1100.py"
       ]
     }
   },
