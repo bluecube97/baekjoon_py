@@ -1,17 +1,12 @@
-board = ""
+board = []
 for _ in range(8):
-    board += input()
+    board.append(input())
 
-isFirstIsWhite = True
-idx = 0
 cnt = 0
 
-for _ in range(8):
-    isFirstIsWhite = not isFirstIsWhite
-    for _ in range(8):
-        isFirstIsWhite = not isFirstIsWhite
-        if isFirstIsWhite and board[idx] == "F":
+for row in range(8):
+    for col in range(8):
+        if (row + col) % 2 == 0 and board[row][col] == "F":
             cnt += 1
-        idx += 1
 
 print(cnt)

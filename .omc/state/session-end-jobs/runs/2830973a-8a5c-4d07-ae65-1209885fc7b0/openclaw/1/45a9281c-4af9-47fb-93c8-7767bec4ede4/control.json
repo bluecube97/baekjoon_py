@@ -1,0 +1,13 @@
+{
+  "jobId": "2830973a-8a5c-4d07-ae65-1209885fc7b0",
+  "action": "openclaw",
+  "attempt": 1,
+  "runnerNonce": "45a9281c-4af9-47fb-93c8-7767bec4ede4",
+  "ownerNonce": "dd9181da-936b-455d-9111-589dacbea3c5",
+  "runner": {
+    "pid": 41756,
+    "processStartIdentity": "ticks:639331491462643884"
+  },
+  "deadlineAt": "2026-12-18T00:05:48.257Z",
+  "idempotencyKey": "788ea570b7531702ba42356b2f7b2ac30bb503f464b70c36b19e72bc042bb1eb"
+}
