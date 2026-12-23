@@ -12,14 +12,12 @@ for _ in range(stdt_count):
             if (idx + 1) % stdt_no == 0:
                 switch[idx] = not switch[idx]
     else:  # 여학생
-        change_idx = 1
-        while (stdt_no - change_idx - 1) >= 0 and (stdt_no + change_idx - 1) < n:
-            if switch[stdt_no - change_idx - 1] == switch[stdt_no + change_idx - 1]:
-                switch[stdt_no - change_idx - 1] = not switch[stdt_no - change_idx - 1]
-                switch[stdt_no + change_idx - 1] = not switch[stdt_no + change_idx - 1]
-                change_idx += 1
-            else:
-                break
+        left, right = stdt_no - 2, stdt_no
+        while left >= 0 and right < n and switch[left] == switch[right]:
+            switch[left] = not switch[left]
+            switch[right] = not switch[right]
+            left -= 1
+            right += 1
 
         switch[stdt_no - 1] = not switch[stdt_no - 1]
 
