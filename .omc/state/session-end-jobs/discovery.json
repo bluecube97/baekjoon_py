@@ -7,6 +7,12 @@
       "attempts": 0,
       "retryAt": "2026-12-18T00:05:10.182Z",
       "acknowledgedAt": "2026-12-18T00:05:47.684Z"
+    },
+    {
+      "sessionId": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+      "attempts": 0,
+      "retryAt": "2026-12-22T07:07:05.292Z",
+      "acknowledgedAt": "2026-12-22T07:07:43.696Z"
     }
   ]
 }

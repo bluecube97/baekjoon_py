@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "jobId": "f3c3972f-7933-4200-b80a-63e1d2886eed",
+  "sessionId": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+  "scopeKey": "29260285a9f6c966d78cd2d7b9d9934dfc74c588c0e262ed934ece1acd244cd0",
+  "revision": 80,
+  "createdAt": "2026-12-22T07:07:05.275Z",
+  "updatedAt": "2026-12-22T07:07:43.688Z",
+  "producerGraceExpiresAt": "2026-12-22T07:07:35.277Z",
+  "bestEffortDeadlineAt": "2026-12-22T07:08:28.277Z",
+  "producers": {
+    "core": {
+      "state": "sealed",
+      "intentKey": "c2a7e68678596dae093c2bbe7a74c6b2370ec8c742b6aee83f33563e696505ab",
+      "payloadDigest": "c2a7e68678596dae093c2bbe7a74c6b2370ec8c742b6aee83f33563e696505ab",
+      "sealedAt": "2026-12-22T07:07:37.383Z",
+      "sealedBy": "recovery"
+    },
+    "wiki": {
+      "state": "no-op",
+      "sealedAt": "2026-12-22T07:07:05.275Z",
+      "sealedBy": "wiki-producer"
+    }
+  },
+  "actions": {
+    "foreground-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "febf6dba2f2536433960a07f7cedce72e946b43ced0896570df80f017b8914d2",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "ended_at": "2026-12-22T07:07:36.308Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-22T07:07:35.649Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "04384169-0b11-4b7c-9180-b532de7442e7",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:37.371Z"
+    },
+    "wiki-capture": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 0,
+      "idempotencyKey": "1719cd1ef5b51e0269b78c4cb8c9308c9c1f7b82fd1c067fc034c060f23863f5",
+      "payload": {},
+      "budgetMs": 9000,
+      "completedAt": "2026-12-22T07:07:05.275Z"
+    },
+    "team-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "cee6ac31df545408e1e822247ac249b3f8182a98a5fe8e448ae3b251e55bdee1",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "ended_at": "2026-12-22T07:07:36.308Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-22T07:07:37.432Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "2ab35ab3-0572-4ab7-baed-46d3dbbf7784",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:38.291Z"
+    },
+    "python-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "1f1370c4ac056606059d517e2f106b602d8cbcb04587b3fcc5f3b9f89e649cd0",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "ended_at": "2026-12-22T07:07:36.308Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-22T07:07:38.323Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "a6ca6139-7e89-46f8-aab4-96cf1cba4c74",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:39.037Z"
+    },
+    "reply-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "0b3a8b47c28b26d56aca004d4f572b96c118f16819c0d35162418816f9a5420a",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-22T07:07:39.062Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "a357732d-9c2e-44f0-a20f-47643097e1dd",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:39.917Z"
+    },
+    "callback": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "d068ede2655bf89e0c0950e087d0603d7dcf45538e94f20a654d08c6f4841895",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "ended_at": "2026-12-22T07:07:36.308Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-22T07:07:39.943Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "3395f240-af6b-4d74-a8d5-a8e178f6257e",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:40.961Z"
+    },
+    "notification": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "89c0438ff63097ce04beb60efb87292ff68a7af350a0ee331f3de9dbf42d62fc",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "ended_at": "2026-12-22T07:07:36.308Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-22T07:07:40.999Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "c14efbd5-e295-4ea1-afff-6a47beda5927",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:42.011Z"
+    },
+    "openclaw": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "31fe8f6e1cf204e27006de511df257326fdd98655122ca437013e8779ffc735b",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "ended_at": "2026-12-22T07:07:36.308Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-22T07:07:42.047Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "49053866-0823-4bf3-9fe7-2e5d81920b92",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:42.839Z"
+    },
+    "spawn-next": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "408951e1348d4a381fd7b22db242636c91151ee01597146cf28243ae3875d0be",
+      "payload": {
+        "transcriptPath": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+        "cwd": "C:\\workspace_personal\\baekjoon_py",
+        "reason": "other",
+        "input": {
+          "session_id": "bde8529f-c31c-47c7-b9f9-73ed4807414a",
+          "transcript_path": "C:\\Users\\wjlee\\AppData\\Roaming\\orca\\claude-profiles\\2033572b-75cb-4efc-8291-a7873b53bd4c\\home\\projects\\C--workspace-personal-baekjoon-py\\bde8529f-c31c-47c7-b9f9-73ed4807414a.jsonl",
+          "cwd": "C:\\workspace_personal\\baekjoon_py",
+          "scratchpad_dir": "C:\\Users\\wjlee\\AppData\\Local\\Temp\\claude\\s\\839615731599\\scratchpad",
+          "prompt_id": "61b5d81a-37b6-40a2-a8f8-83382688029a",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-22T07:07:42.866Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "62b0ab63-8199-46d3-b142-7c0fb9aef480",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-22T07:07:45.280Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-22T07:07:43.638Z"
+    }
+  },
+  "owner": null,
+  "phase": "complete",
+  "recoverableFailure": {
+    "reason": "actions-settled",
+    "releasedAt": "2026-12-22T07:07:43.663Z",
+    "ownerNonce": "aaa6ebd2-811e-4990-9356-73cff5cba08b"
+  },
+  "completion": {
+    "completedAt": "2026-12-22T07:07:43.663Z",
+    "terminalDigest": "0cf0403a3753d5b116fd78afbb4ec3179069b18c7a6505b0153898f3cddf764b",
+    "terminalRevision": 79
+  }
+}
