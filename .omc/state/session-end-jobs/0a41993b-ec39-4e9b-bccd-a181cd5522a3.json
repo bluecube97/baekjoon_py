@@ -3,14 +3,16 @@
   "jobId": "f6c14bac-fe77-4940-9a06-66bf59142acf",
   "sessionId": "0a41993b-ec39-4e9b-bccd-a181cd5522a3",
   "scopeKey": "29260285a9f6c966d78cd2d7b9d9934dfc74c588c0e262ed934ece1acd244cd0",
-  "revision": 0,
+  "revision": 6,
   "createdAt": "2026-12-23T06:22:10.198Z",
-  "updatedAt": "2026-12-23T06:22:10.198Z",
+  "updatedAt": "2026-12-26T05:50:36.062Z",
   "producerGraceExpiresAt": "2026-12-23T06:22:40.200Z",
   "bestEffortDeadlineAt": "2026-12-23T06:23:33.200Z",
   "producers": {
     "core": {
-      "state": "absent"
+      "state": "no-op",
+      "sealedAt": "2026-12-26T05:50:35.952Z",
+      "sealedBy": "recovery"
     },
     "wiki": {
       "state": "no-op",
@@ -22,11 +24,12 @@
     "foreground-cleanup": {
       "class": "required",
       "phase": "deferred-required",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "febf6dba2f2536433960a07f7cedce72e946b43ced0896570df80f017b8914d2",
       "payload": {},
-      "budgetMs": 9000
+      "budgetMs": 9000,
+      "lastOutcomeCode": "required-core-producer-absent"
     },
     "wiki-capture": {
       "class": "required",
@@ -41,67 +44,84 @@
     "team-cleanup": {
       "class": "required",
       "phase": "deferred-required",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "cee6ac31df545408e1e822247ac249b3f8182a98a5fe8e448ae3b251e55bdee1",
       "payload": {},
-      "budgetMs": 9000
+      "budgetMs": 9000,
+      "lastOutcomeCode": "required-core-producer-absent"
     },
     "python-cleanup": {
       "class": "required",
       "phase": "deferred-required",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "1f1370c4ac056606059d517e2f106b602d8cbcb04587b3fcc5f3b9f89e649cd0",
       "payload": {},
-      "budgetMs": 9000
+      "budgetMs": 9000,
+      "lastOutcomeCode": "required-core-producer-absent"
     },
     "reply-cleanup": {
       "class": "required",
       "phase": "deferred-required",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "0b3a8b47c28b26d56aca004d4f572b96c118f16819c0d35162418816f9a5420a",
       "payload": {},
-      "budgetMs": 9000
+      "budgetMs": 9000,
+      "lastOutcomeCode": "required-core-producer-absent"
     },
     "callback": {
       "class": "best-effort",
       "phase": "deferred-best-effort",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "d068ede2655bf89e0c0950e087d0603d7dcf45538e94f20a654d08c6f4841895",
       "payload": {},
-      "budgetMs": 2000
+      "budgetMs": 2000,
+      "lastOutcomeCode": "best-effort-core-producer-absent"
     },
     "notification": {
       "class": "best-effort",
       "phase": "deferred-best-effort",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "89c0438ff63097ce04beb60efb87292ff68a7af350a0ee331f3de9dbf42d62fc",
       "payload": {},
-      "budgetMs": 2000
+      "budgetMs": 2000,
+      "lastOutcomeCode": "best-effort-core-producer-absent"
     },
     "openclaw": {
       "class": "best-effort",
       "phase": "deferred-best-effort",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "31fe8f6e1cf204e27006de511df257326fdd98655122ca437013e8779ffc735b",
       "payload": {},
-      "budgetMs": 2000
+      "budgetMs": 2000,
+      "lastOutcomeCode": "best-effort-core-producer-absent"
     },
     "spawn-next": {
       "class": "best-effort",
       "phase": "deferred-best-effort",
-      "status": "pending",
+      "status": "expired",
       "attempts": 0,
       "idempotencyKey": "408951e1348d4a381fd7b22db242636c91151ee01597146cf28243ae3875d0be",
       "payload": {},
-      "budgetMs": 2000
+      "budgetMs": 2000,
+      "lastOutcomeCode": "best-effort-core-producer-absent"
     }
   },
   "owner": null,
-  "phase": "collecting"
+  "phase": "complete",
+  "recoverableFailure": {
+    "reason": "actions-settled",
+    "releasedAt": "2026-12-26T05:50:36.022Z",
+    "ownerNonce": "a3e455f4-a07a-4fc6-b577-5c561c17d22d"
+  },
+  "completion": {
+    "completedAt": "2026-12-26T05:50:36.022Z",
+    "terminalDigest": "44238ccbf98722594daaf2fe1553a455af5c62948281f579c5b043ffa56b7c2a",
+    "terminalRevision": 5
+  }
 }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "cursor": 0,
+  "cursor": 1,
   "tickets": [
     {
       "sessionId": "eef6463a-10f3-49bd-be46-bcc2c54c47a0",
@@ -17,7 +17,8 @@
     {
       "sessionId": "0a41993b-ec39-4e9b-bccd-a181cd5522a3",
       "attempts": 0,
-      "retryAt": "2026-12-23T06:22:10.215Z"
+      "retryAt": "2026-12-23T06:22:10.215Z",
+      "acknowledgedAt": "2026-12-26T05:50:36.072Z"
     }
   ]
 }
